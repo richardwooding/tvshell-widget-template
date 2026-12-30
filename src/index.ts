@@ -10,9 +10,9 @@ interface Settings {
 export default defineWidget({
   mount(root, ctx) {
     root.innerHTML = `
-      <div style="height:100%;display:flex;flex-direction:column;justify-content:center;padding:1.2vw">
-        <div class="place" style="font-size:1.4vw;opacity:.8"></div>
-        <div class="temp" style="font-size:4vw;font-weight:300"></div>
+      <div style="box-sizing:border-box;height:100%;display:flex;flex-direction:column;justify-content:center;padding:var(--tv-gap)">
+        <div class="place" style="font-size:min(14cqh,10cqw);color:var(--tv-muted)"></div>
+        <div class="temp" style="font-size:min(46cqh,34cqw);font-weight:300;line-height:1"></div>
       </div>`;
     const place = root.querySelector<HTMLElement>(".place")!;
     const temp = root.querySelector<HTMLElement>(".temp")!;
